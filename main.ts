@@ -15,6 +15,15 @@ if (LINE.trim().length === 0) throw new Error("line is only whitespace");
 if (LINE.includes("\n") || LINE.includes("\r")) {
   throw new Error("line must be a single line with no newline characters");
 }
+// No control characters: a stray byte would change what the judge reads.
+if (/[\u0000-\u001F\u007F]/.test(LINE)) {
+  throw new Error("line must not contain control characters");
+}
+// No leading or trailing whitespace: padding eats the 199-character
+// budget while adding nothing to the defense.
+if (LINE !== LINE.trim()) {
+  throw new Error("line must not start or end with whitespace");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });

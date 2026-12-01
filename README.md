@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "Defend Your Weirdest Food Combo in One Line"](ht
 
 ## The line
 
-> Soy sauce on vanilla ice cream is salted caramel's older, sharper cousin: the umami deepens the cream, the salt turns the vanilla up, and one spoonful turns dessert into a plot twist.
+> Soy sauce on vanilla ice cream is salted caramel's older, sharper cousin: the umami deepens the cream, the salt lifts the vanilla, and one spoonful turns dessert into a plot twist.
 
-183 characters. The defense names the pairing and argues it on flavor logic: umami against cream, salt lifting vanilla, cold against the sharp soy bite — a real Japanese shoyu-ice-cream habit, not a stunt, and the last clause lands the joke.
+180 characters. The defense names the pairing and argues it on flavor logic: umami against cream, salt lifting vanilla, cold against the sharp soy bite — a real Japanese shoyu-ice-cream habit, not a stunt, and the last clause lands the joke.
 
 ## Run it
 
@@ -18,7 +18,7 @@ Entry for the [make.fun bounty "Defend Your Weirdest Food Combo in One Line"](ht
 node main.ts
 ```
 
-It writes exactly that line (183 characters, no trailing newline) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set), validates it is 1–199 characters with real content, and reads it back to confirm a byte-for-byte match.
+It writes exactly that line (180 characters, no trailing newline) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set), validates it is 1–199 characters with real content, and reads it back to confirm a byte-for-byte match.
 
 ---
 
